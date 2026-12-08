@@ -1,6 +1,6 @@
 # UD1. Desarrollo de software
 
-Un programa es un conjunto de instrucciones que el ordenador ejecuta.
+Un programa es una secuencia de instrucciones que resuelve un problema concreto.
 
 ## Fases del desarrollo
 1. Análisis de requisitos
