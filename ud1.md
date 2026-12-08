@@ -7,7 +7,7 @@ Un programa es un conjunto de instrucciones que el ordenador ejecuta.
 2. Diseño
 3. Codificación
 4. Pruebas
-5. Documentación
+5. Documentación técnica y de usuario
 6. Explotación y mantenimiento
 
 El código fuente se traduce a código máquina mediante compiladores o intérpretes.

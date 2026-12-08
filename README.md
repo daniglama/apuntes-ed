@@ -6,4 +6,4 @@ Contenido:
 - ud1.md: Desarrollo de software
 - ud2.md: Instalación y uso de entornos de desarrollo
 
-Estado: en elaboración.
+Estado: en elaboración (revisado en diciembre).
