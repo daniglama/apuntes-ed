@@ -6,4 +6,4 @@ Contenido:
 - ud1.md: Desarrollo de software
 - ud2.md: Instalación y uso de entornos de desarrollo
 
-Estado: pendiente de revisión final.
+Estado: validado por el profesor, pendiente de revisión final.
