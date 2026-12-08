@@ -3,7 +3,7 @@
 Un programa es un conjunto de instrucciones que el ordenador ejecuta.
 
 ## Fases del desarrollo
-1. Análisis
+1. Análisis de requisitos
 2. Diseño
 3. Codificación
 4. Pruebas
