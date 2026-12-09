@@ -13,3 +13,4 @@ Un programa es un conjunto ordenado de instrucciones, escritas en un lenguaje de
 El código fuente se traduce a código máquina mediante compiladores o intérpretes.
 
 Nota de clase: el ciclo de vida en cascada sigue las fases en orden.
+Repaso: un algoritmo es una secuencia finita de pasos que resuelve un problema.
