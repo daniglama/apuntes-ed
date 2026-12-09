@@ -11,3 +11,5 @@ Un programa es un conjunto ordenado de instrucciones, escritas en un lenguaje de
 6. Explotación y mantenimiento
 
 El código fuente se traduce a código máquina mediante compiladores o intérpretes.
+
+Repaso: un algoritmo es una secuencia finita de pasos que resuelve un problema.
